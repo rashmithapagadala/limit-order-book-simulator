@@ -1,0 +1,76 @@
+{
+  "data": "synthetic order flow (not real market data)",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "steps_per_run": 30000,
+  "refresh_every_steps": 40,
+  "quote_size": 10,
+  "quote_offset_ticks": 1,
+  "markout_horizon_steps": 100,
+  "by_latency_steps": {
+    "0": {
+      "mean_fill_rate": 0.26134666666666667,
+      "mean_pnl": 11.699150644344149,
+      "mean_avg_queue_ahead": 197.80346666666665,
+      "total_filled_qty": 19601,
+      "n_fills": 3084,
+      "qty_weighted_markout_bps_100step": 0.36847234351459085,
+      "adverse_fill_share_qty_weighted": 0.3507474108463854
+    },
+    "5": {
+      "mean_fill_rate": 0.2587333333333333,
+      "mean_pnl": 6.502330187012558,
+      "mean_avg_queue_ahead": 205.6924,
+      "total_filled_qty": 19405,
+      "n_fills": 3078,
+      "qty_weighted_markout_bps_100step": 0.30730403237161064,
+      "adverse_fill_share_qty_weighted": 0.37335738211801084
+    },
+    "20": {
+      "mean_fill_rate": 0.28874666666666665,
+      "mean_pnl": 11.729805647549165,
+      "mean_avg_queue_ahead": 192.7005333333333,
+      "total_filled_qty": 21656,
+      "n_fills": 3402,
+      "qty_weighted_markout_bps_100step": 0.21804335295598806,
+      "adverse_fill_share_qty_weighted": 0.39887329146656814
+    }
+  },
+  "by_latency_and_regime": {
+    "latency_0_high_vol": {
+      "qty_weighted_markout_bps_100step": 0.32540131578433323,
+      "filled_qty": 14974,
+      "n_fills": 2349
+    },
+    "latency_0_low_vol": {
+      "qty_weighted_markout_bps_100step": 0.5078597585206155,
+      "filled_qty": 4627,
+      "n_fills": 735
+    },
+    "latency_5_high_vol": {
+      "qty_weighted_markout_bps_100step": 0.25823436358217905,
+      "filled_qty": 15143,
+      "n_fills": 2399
+    },
+    "latency_5_low_vol": {
+      "qty_weighted_markout_bps_100step": 0.4816498780962381,
+      "filled_qty": 4262,
+      "n_fills": 679
+    },
+    "latency_20_high_vol": {
+      "qty_weighted_markout_bps_100step": 0.14528740252583158,
+      "filled_qty": 16318,
+      "n_fills": 2551
+    },
+    "latency_20_low_vol": {
+      "qty_weighted_markout_bps_100step": 0.4404546678902881,
+      "filled_qty": 5338,
+      "n_fills": 851
+    }
+  }
+}
